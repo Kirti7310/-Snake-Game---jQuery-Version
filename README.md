@@ -17,5 +17,5 @@ This project demonstrates grid-based movement, collision detection, DOM manipula
 - Clean minimal UI
 
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3228062d-dd0d-4601-8917-202bdf49546c" />
+<img width="1843" height="867" alt="image" src="https://github.com/user-attachments/assets/d579e933-49a5-430e-8cbf-7c825bf9c436" />
 
